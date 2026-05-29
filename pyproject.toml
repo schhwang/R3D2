@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "r3d2"
+version = "0.0.1"
+description = "R3D2 diffusion model Realistic 3D Asset Insertion"
+readme = "README.md"
+requires-python = ">=3.9"
+
+dependencies = [
+    "tyro >= 0.9",
+    "torch >= 2.1",
+    "torchvision >= 0.20",
+    "diffusers >= 0.32",
+    "accelerate >= 1.4",
+    "transformers >= 4.49",
+    "datasets >= 3.3",
+    "wandb >= 0.16",
+    "torchmetrics>=1.6.2",
+    "tqdm>=4.67.1",
+    "lpips>=0.1.4",
+    "peft>=0.14",
+    "torch-fidelity",
+]
+
+[tool.setuptools]
+packages = ["r3d2"]
+
+[tool.ruff]
+line-length = 120
