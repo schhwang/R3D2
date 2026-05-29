@@ -1,8 +1,18 @@
+<p align="center">
+    <!-- project badges -->
+    <a href="https://research.zenseact.com/publications/R3D2/"><img src="https://img.shields.io/badge/Project-Page-ffa"/></a>
+    <!-- paper badges -->
+    <a href="https://www.arxiv.org/abs/2506.07826">
+        <img src='https://img.shields.io/badge/arXiv-Page-aff'>
+    </a>
+</p>
 
+<div align="center">
+<h3 align="center">R3D2: Realistic 3D Asset Insertion via Diffusion for Autonomous Driving Simulation</h3>
 
-### R3D2: Realistic 3D Asset Insertion via Diffusion for Autonomous Driving Simulation
-
-
+<p align="center">
+  <img src="assets/method_diagram.png" alt="R3D2 method diagram" width="80%"/>
+</p>
 
 [Project page](https://research.zenseact.com/publications/R3D2/)  ·
 [Paper](https://www.arxiv.org/abs/2506.07826)  ·
@@ -10,7 +20,7 @@
 [Usage](#usage)  ·
 [Citation](#citation)
 
-
+</div>
 
 ## About
 
