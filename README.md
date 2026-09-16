@@ -26,6 +26,12 @@
 
 </div>
 
+## News
+
+- **September 2026:** Following the update to the [Waymo Dataset License](https://waymo.com/open/terms/)
+  permitting trained model releases, [R3D2](https://huggingface.co/bertaveira/R3D2) and
+  [R3D2-big](https://huggingface.co/bertaveira/R3D2-big) weights are now available for non-commercial use on Hugging Face 🤗.
+
 ## About
 
 This is the official code release for *R3D2: Realistic 3D Asset Insertion via Diffusion for
@@ -123,11 +129,16 @@ uv run r3d2/scripts/validate.py R3D2 --data.data-path /path/to/dataset \
 
 ### Inference
 
-Single image (on an exported pipeline directory):
+Download [R3D2](https://huggingface.co/bertaveira/R3D2) and run on a single image after setup:
 
 ```bash
-uv run r3d2/scripts/eval.py --model-path outputs/<run>/model --image-path input.jpg --output-path out.png
+uv run huggingface-cli download bertaveira/R3D2 --local-dir checkpoints/R3D2
+uv run r3d2/scripts/eval.py --model-path checkpoints/R3D2 --image-path input.jpg --output-path out.png
 ```
+
+For [R3D2-big](https://huggingface.co/bertaveira/R3D2-big), replace `R3D2` with `R3D2-big`
+in both commands. You can also point `--model-path` at your own exported pipeline.
+The CLI uses FP32; see the model cards for standalone Diffusers instructions using FP16 to reduce GPU memory use.
 
 Video (requires `ffmpeg` on the system path):
 
@@ -163,4 +174,9 @@ If you find this work useful, please consider citing:
 
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE).
+Code: Apache License 2.0. See [LICENSE](LICENSE).
+
+Pretrained weights are for **non-commercial use only** under the Waymo Dataset License Agreement;
+all downstream use and modification are subject to its terms. See the full licenses for
+[R3D2](https://huggingface.co/bertaveira/R3D2/blob/main/LICENSE.md) and
+[R3D2-big](https://huggingface.co/bertaveira/R3D2-big/blob/main/LICENSE.md).
